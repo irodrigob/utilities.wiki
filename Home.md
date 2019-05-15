@@ -27,10 +27,10 @@ Directorios / Directories:
     * GET_HTTP_PROTOCOL --> Devuelve si la comunicación HTTP se esta haciendo por HTTP o HTTP / Returns if HTTP communication is being made through HTTP or HTTP
 * ALINK --> Utilidades para Archivelink/GOS/Otros / Utilities for Archivelinki/GOS/Others   
    *  Class ZCL_CA_ARCHIVELINK --> Contiene los métodos para poder listar documentos archivados del archivelink, GOS y BDS. Desde esta clase es posible subir un fichero a una tabla temporal y más tarde mover ese archivo temporal al archivelink. Los métodos principales son: / It contains the methods to list archived files of archivelink, GOS and BDS. From this class it is possible to upload a file to a temporary table and later move that temporary file to archivelink. The main methods are:
-   * UPLOAD_FILE_TMP --> Sube un documento a una tabla temporal. / Upload a document to a temporary table.
-   * CONV_TMP_FILE_2_ALINK --> Mueve el documento temporal a un objeto del archivelink / Move the temporary document to an archivelink object
-   * UPLOAD_FILE_2_ALINK --> Sube un documento al Archivelink / Upload a document to the Archivelink
-   * UPLOAD_FILE_2_GOS --> Sube un documento al GOS / Upload a document to the GOS
-   * GET_DOCUMENT_LIST --> Listado de documentos de un objeto de negocio. Recupera los valores del Archivelink, GOS y BDS. Los métodos de cada tipo repositorio puede ser llamado individualmente al ser públicos. / List of documents of a business object. Recovers the values of Archivelink, GOS and BDS. The methods of each repository type can be called individually by being public.
-   * DELETE_DOCUMENT --> Elimina un documento del Archivelink y/o GOS / Delete a document from Archivelink and/or GOS
-  
+      * UPLOAD_FILE_TMP --> Sube un documento a una tabla temporal. / Upload a document to a temporary table.
+      * CONV_TMP_FILE_2_ALINK --> Mueve el documento temporal a un objeto del archivelink / Move the temporary document to an archivelink object
+      * UPLOAD_FILE_2_ALINK --> Sube un documento al Archivelink / Upload a document to the Archivelink
+      * UPLOAD_FILE_2_GOS --> Sube un documento al GOS / Upload a document to the GOS
+      * GET_DOCUMENT_LIST --> Listado de documentos de un objeto de negocio. Recupera los valores del Archivelink, GOS y BDS. Los métodos de cada tipo repositorio puede ser llamado individualmente al ser públicos. / List of documents of a business object. Recovers the values of Archivelink, GOS and BDS. The methods of each repository type can be called individually by being public.
+      * DELETE_DOCUMENT --> Elimina un documento del Archivelink y/o GOS / Delete a document from Archivelink and/or GOS
+      * GET_DOCUMENT_DATA --> Devuelve el contenido de un documento del Archivelink y/o GOS / Returns the contents of an Archivelink and/or GOS document
