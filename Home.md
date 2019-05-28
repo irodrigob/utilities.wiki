@@ -34,3 +34,8 @@ Directorios / Directories:
       * GET_DOCUMENT_LIST --> Listado de documentos de un objeto de negocio. Recupera los valores del Archivelink, GOS y BDS. Los métodos de cada tipo repositorio puede ser llamado individualmente al ser públicos. / List of documents of a business object. Recovers the values of Archivelink, GOS and BDS. The methods of each repository type can be called individually by being public.
       * DELETE_DOCUMENT --> Elimina un documento del Archivelink y/o GOS / Delete a document from Archivelink and/or GOS
       * GET_DOCUMENT_DATA --> Devuelve el contenido de un documento del Archivelink y/o GOS / Returns the contents of an Archivelink and/or GOS document
+  * Programas de ejemplo / Example programs:
+    * zutil_alink_example_1 --> Subida de un documento termporal / Uploading a temporary document
+    * zutil_alink_example_2 --> Subida de un documento al GOS de SAP / Uploading a document to SAP GOS
+    * zutil_alink_example_3 --> Listado de documentos archivados / List of archived documents
+    * zutil_alink_example_4 --> Borrado de un documento GOS / Deleting a GOS document
